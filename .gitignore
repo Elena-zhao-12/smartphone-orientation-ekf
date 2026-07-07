@@ -1,0 +1,15 @@
+_excluded_from_github/
+archive/legacy-code/
+.agents/
+.codex/
+
+# MATLAB temporary/autosave files
+*.asv
+*.m~
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Local compressed submissions
+*.rar
