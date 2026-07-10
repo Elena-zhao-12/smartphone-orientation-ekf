@@ -18,8 +18,6 @@ result plotting are the student implementation.
 +-- src/                    # MATLAB source code and required Java sensor jar
 +-- data/                   # Recorded measurement and estimate data
 +-- docs/                   # Project report, assignment instruction, figures
-+-- archive/legacy-code/    # Local historical task stages, ignored by git
-+-- _excluded_from_github/   # Local duplicates/submission artifacts, ignored
 ```
 
 ## Main Files
